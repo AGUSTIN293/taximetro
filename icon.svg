@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" fill="#000"/>
+  <text x="256" y="200" font-family="Arial Black" font-size="180" fill="#ffcc00" text-anchor="middle">🚕</text>
+  <text x="256" y="380" font-family="Arial Black" font-size="80" fill="#ff3333" text-anchor="middle">TAXI</text>
+</svg>
